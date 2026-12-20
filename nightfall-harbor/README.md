@@ -1,6 +1,6 @@
 # 夜幕突围 · 七号码头
 
-**[进入港区，在线游玩](https://zhusijie.github.io/games/nightfall-harbor/)**　｜　镜魇来袭 v2.8.4　｜　[游戏合集](https://zhusijie.github.io/games/)　｜　[留言建议](https://github.com/zhusijie/games/issues)
+**[进入港区，在线游玩](https://zhusijie.github.io/games/nightfall-harbor/)**　｜　镜魇来袭 v2.8.5　｜　[游戏合集](https://zhusijie.github.io/games/)　｜　[留言建议](https://github.com/zhusijie/games/issues)
 
 用支持 WebGL 2 的电脑浏览器打开，准备好键盘和鼠标，无需安装或登录。想离线玩，可以在[游戏合集](https://zhusijie.github.io/games/)点击「下载离线版」，双击下载的 HTML 文件即可。如果下载了整个仓库，请先解压，再打开 nightfall-harbor 文件夹里的 index.html。
 
@@ -35,6 +35,8 @@
 - **救援**　5 个求救者里有 2 个伪人。走到 8 米内按 Q 辨别，救出 3 人后在北港撤离。
 - **爆破**　在油库和货场按住 E 安装炸弹，倒计时结束前返回南门撤离。
 - **猎杀**　击败铁壁、尖啸者、零号宿主和西北堆场的镜魇。横移躲冲刺，跳过震荡波，离开手雷落点。
+
+捡到脉冲手雷后，按 8 切换，左键投掷。黄绿色尾迹标出飞行路线。爆炸时亮环向外扩散，伤害半径为 8.8 米，墙体能挡住伤害。按 Esc 可打开「减少晃动和闪光」。
 
 枪弹爆头造成 3 倍伤害。红色自爆丧尸碰到你或被击杀都会爆炸，退到 6 米外再打，它也能炸伤同伴。镜魇的血量降至 75% 和 40% 时会自动分身并换位，分别生成 2 个和 3 个分身。观察攻击后首领血条是否下降，就能判断哪个是真身。
 
