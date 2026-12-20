@@ -4,7 +4,7 @@
 
 ## [夜幕突围 · 七号码头](./nightfall-harbor/)
 
-开局只有一把小刀。码头上有五个人在求救，其中两个是伪人。你能找到真正的幸存者，带他们撤离吗？
+开局按 E 捡起手枪。码头上有五个人在求救，其中两个是伪人。你能找到真正的幸存者，带他们撤离吗？
 
 **[在线游玩](https://zhusijie.github.io/games/nightfall-harbor/)**　·　[下载离线版](https://zhusijie.github.io/games/#download)　·　[玩法和按键](./nightfall-harbor/README.md)
 

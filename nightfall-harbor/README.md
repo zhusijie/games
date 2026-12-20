@@ -1,6 +1,6 @@
 # 夜幕突围 · 七号码头
 
-**[进入港区，在线游玩](https://zhusijie.github.io/games/nightfall-harbor/)**　｜　镜魇来袭 v2.8.1　｜　[游戏合集](https://zhusijie.github.io/games/)　｜　[留言建议](https://github.com/zhusijie/games/issues)
+**[进入港区，在线游玩](https://zhusijie.github.io/games/nightfall-harbor/)**　｜　镜魇来袭 v2.8.2　｜　[游戏合集](https://zhusijie.github.io/games/)　｜　[留言建议](https://github.com/zhusijie/games/issues)
 
 用支持 WebGL 2 的电脑浏览器打开，准备好键盘和鼠标，无需安装或登录。想离线玩，可以在[游戏合集](https://zhusijie.github.io/games/)点击「下载离线版」，双击下载的 HTML 文件即可。如果下载了整个仓库，请先解压，再打开 nightfall-harbor 文件夹里的 index.html。
 
@@ -24,7 +24,7 @@
 
 ## 第一次进入港区
 
-从南门出发，先拾取蓝色护甲。用小刀击倒第一只丧尸，靠近掉落的手枪按 E。东南装备库有突击步枪和第二件护甲。
+进入港区后，直接按 E 捡起左前方的脉冲手枪。手枪已装好 14 发子弹，小刀仍在背包里，按 6 可以切换。沿路向前可拾取蓝色护甲。东南装备库有突击步枪和第二件护甲。
 
 - **救援**　5 个求救者里有 2 个伪人。走到 8 米内按 Q 辨别，救出 3 人后在北港撤离。
 - **爆破**　在油库和货场按住 E 安装炸弹，倒计时结束前返回南门撤离。
