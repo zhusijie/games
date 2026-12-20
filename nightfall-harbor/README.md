@@ -1,6 +1,6 @@
 # 夜幕突围 · 七号码头
 
-**[进入港区，在线游玩](https://zhusijie.github.io/games/nightfall-harbor/)**　｜　镜魇来袭 v2.8.0　｜　[游戏合集](https://zhusijie.github.io/games/)　｜　[留言建议](https://github.com/zhusijie/games/issues)
+**[进入港区，在线游玩](https://zhusijie.github.io/games/nightfall-harbor/)**　｜　镜魇来袭 v2.8.1　｜　[游戏合集](https://zhusijie.github.io/games/)　｜　[留言建议](https://github.com/zhusijie/games/issues)
 
 用支持 WebGL 2 的电脑浏览器打开，准备好键盘和鼠标，无需安装或登录。想离线玩，可以在[游戏合集](https://zhusijie.github.io/games/)点击「下载离线版」，双击下载的 HTML 文件即可。如果下载了整个仓库，请先解压，再打开 nightfall-harbor 文件夹里的 index.html。
 
@@ -34,7 +34,7 @@
 
 弹匣打空后需要自己右击换弹，跑动或停火都不会自动装填。进度圈走完前不能开火或切枪，仍可移动、跳跃和拾取物资。
 
-按 M 打开地图，点击紫色王冠可导航到丧尸之母。消灭母体能切断该处的增援。
+开局的敌人位置固定。后续增援只从丧尸之母身侧走出。紫色脉冲会提前标出出口，周围被堵住时暂停孵化。按 Q 可以查看增援来自哪只母体，按 M 点击紫色王冠可以导航到巢穴。消灭全部母体后停止增援。原有敌人、伪人现形和镜魇分身仍然存在。
 
 | 操作 | 按键 |
 | --- | --- |
